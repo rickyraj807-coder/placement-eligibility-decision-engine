@@ -1,9 +1,9 @@
 public class EligibilityChecker {
     private  EligibilityRule[] rules;
     public EligibilityChecker(){
-        rules = new EligibilityRule[]{
-            new percentageRule(),new BacklogRule(),new GraduationYearRule()
-        };
+     
+        // Constructor create
+        rules = new EligibilityRule[]{new percentageRule(),new BacklogRule(),new GraduationYearRule(), new SkillRule()};
     }
     public boolean evaluate(Candidate candidate, Job job) {
         boolean eligible = true;
